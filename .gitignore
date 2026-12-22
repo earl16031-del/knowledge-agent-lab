@@ -1,0 +1,6 @@
+.env
+data/
+workspace_notes/
+node_modules/
+push-to-github.bat
+.DS_Store

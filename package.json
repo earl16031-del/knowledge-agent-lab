@@ -1,0 +1,13 @@
+{
+  "name": "knowledge-agent-lab",
+  "version": "3.0.0",
+  "description": "AI PM 第 2 轮实战作品：私域研报与知识库行动型 Agent（生产级 RAG + Tools/MCP + Eval）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
